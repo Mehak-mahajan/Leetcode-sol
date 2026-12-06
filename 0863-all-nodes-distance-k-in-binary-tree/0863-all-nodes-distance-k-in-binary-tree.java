@@ -94,4 +94,18 @@ class Solution {
 
 // now in this ques we can go radially downwards and upwards 
 
-// 
+// 5. Difference: Distance K vs Burning Tree
+// Distance K	Burning Tree
+// Find nodes at exactly K distance	Burn the entire tree
+// Target is given as a node	Target is given as an integer in GFG
+// Stop after K levels	Stop when queue becomes empty
+// distance++ after each level	time++ only if a new node burns
+// Parent map + visited + BFS	Parent map + visited + BFS
+
+
+
+// what is in buring node q it is same as this ques 2 things to rember that int target so we have to make it node 
+
+// because in queuewe pass the node target na not val and second thing here we maintend the if burned boolean bcaz we have to increase the tym only when it burned otherwise not
+
+// in k distance we increase the distance bcauze at every level is processed 
