@@ -33,9 +33,13 @@ class Solution {
         }
 
         // If node is not found
+
+        // yh condition check hoti jb hume node na mile kyuki hum loop se exit hote to agr vo node eist nhi krti iska mtlb current null return root
         if (current == null) {
             return root;
         }
+
+        // now the node has been found out we have to check rhe 3 cases 
 
         // Case 1 and Case 2:
         // Node has zero or one child
@@ -49,10 +53,14 @@ class Solution {
                 child = current.right;
             }
 
-            // If deleting the root
+            // now we have to check if we have del the node check isd it root node how i k that is the root node if parent is null that means is the root node 
             if (parent == null) {
                 return child;
             }
+
+            // this condition is check when parent node not null 
+
+            // current is the node i want to del but how do i know that from which ppointer i ahve to connect thsi 
 
             // Connect parent to child
             if (parent.left == current) {
@@ -74,6 +82,8 @@ class Solution {
                 successorParent = successor;
                 successor = successor.left;
             }
+
+            // jab hmre pass 2 children hote jo humne node del krna hota to hum current ko successor ke sth replace krdete 
 
             // Replace current value with successor value
             current.val = successor.val;
